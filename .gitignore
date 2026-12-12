@@ -1,0 +1,13 @@
+/_build/
+/cover/
+/deps/
+/doc/
+erl_crash.dump
+*.ez
+mob_kokoro-*.tar
+/tmp/
+
+# The signature is made fresh by .github/workflows/release.yml on every
+# release, over exactly what ships, so it is never committed and can't go
+# stale. priv/mob_plugin.pub IS committed.
+priv/mob_plugin.sig
